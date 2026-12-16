@@ -87,6 +87,35 @@ The program uses separate memory variables to store the arithmetic results.
 Registers are small, fast storage locations inside the CPU. Memory stores program data and variables. General-purpose registers such as `RAX`, `RBX`, and `RDX` are used for calculations and data transfer.
 
 The instruction pointer (`RIP`) stores the address of the next instruction to be executed.
+ 
+### Debugging Screenshots
+
+The following screenshots demonstrate the program execution and verification in SASM. They show the values loaded into registers, stored in memory, and the results of arithmetic operations.
+
+**1. Data Declarations**
+
+![Data Declarations](docs/screenshots/01-data-declarations.png)
+
+**2. Byte and Word Transfer**
+
+![Byte and Word Transfer](docs/screenshots/02-byte-word-transfer.png)
+
+**3. Dword and Qword Transfer**
+
+![Dword and Qword Transfer](docs/screenshots/03-dword-qword-transfer.png)
+
+**4. Arithmetic Operations**
+
+![Arithmetic Operations](docs/screenshots/04-arithmetic-operations.png)
+
+**5. Division**
+
+![Division](docs/screenshots/05-division.png)
+
+**6. Signed Arithmetic**
+
+![Signed Arithmetic](docs/screenshots/06-signed-arithmetic.png)
+
 
 ## E. Instructions to Assemble and Run
 
